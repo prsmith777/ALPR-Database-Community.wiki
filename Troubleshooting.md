@@ -1,0 +1,31 @@
+# Troubleshooting and FAQs
+
+Start with **Settings → Release** and record the installed version and source revision. Keep exact error text and support logs privately; sanitize anything posted publicly.
+
+## Which Windows installer file do I need?
+
+Choose **Windows-x64-Setup.exe** under Assets in the [latest stable release](https://github.com/prsmith777/ALPR-Database-Community/releases/latest). The source-code archive and Windows Update.zip are not the graphical Setup. See [download and install](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md#download-and-install) for the four Setup choices.
+
+## Do I need to uninstall or replace the API key for an update?
+
+No. Normal updates preserve the password, ingestion API key, data and settings. Use **Settings → Software Updates**, complete the listed checks and select **Accept update**. Older native Windows installations without the updater service need the latest graphical Setup once, using its existing-installation update option. See [Windows updates](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md#update-an-existing-windows-installation).
+
+## Why does localhost work but another computer cannot connect?
+
+`localhost` refers to the computer running the browser. Another device needs the ALPR computer's LAN address, application port and enabled local-network access. Follow [Windows network access](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#local-network-access); keep the database port local.
+
+## Why do Settings look different inside a VM?
+
+The shared layout adapts to browser width and zoom. A narrow view uses a horizontally scrolling Settings navigation bar. Maximize the browser or adjust zoom to reveal the wider sidebar layout.
+
+## What if Setup fails or still shows the old release?
+
+Verify **Settings → Release** on the target computer after Setup completes. Preserve the installed data, recovery folders and indicated support log. Follow [interrupted-update recovery](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#retrying-an-interrupted-windows-update) or [row-count validation guidance](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#row-count-validation-during-updates). Keep antivirus enabled and retain the exact filename and threat name if a file was blocked.
+
+## Why is ReID not producing useful results?
+
+ReID needs a usable whole-vehicle image. Save the camera's direction profile, then configure and save the recorded LPR or overview source and its timing for each direction. Use the frame diagnostics. Plate-only, clipped, ambiguous or monochrome frames may be unsuitable. See [vehicle identity](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/VEHICLE_IDENTITY.md). Similarity is a review aid, not identity proof.
+
+## Where can I ask for help?
+
+Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup help and the [bug form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible failures. Include the version and sanitized steps. Keep credentials, real plates, imagery, private addresses and database contents out of public reports. Use [private vulnerability reporting](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new) for security concerns.

@@ -1,0 +1,1 @@
+Detailed guides are versioned in the [Community repository](https://github.com/prsmith777/ALPR-Database-Community/tree/main/docs). For the exact installed version, use its [release tag](https://github.com/prsmith777/ALPR-Database-Community/releases). Public reports must exclude credentials, private plate data and imagery.
