@@ -19,6 +19,8 @@ The Windows guide explains the exact Setup choices, initial password, first logi
 
 Follow the [README quick start](https://github.com/prsmith777/ALPR-Database-Community#linux) and [Linux installation guide](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/INSTALL.md). The verified bootstrap installs supported prerequisites and runs the guided installer. Review the explicit [host compatibility matrix](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMPATIBILITY.md) first.
 
+From v0.1.53, successful fresh Linux installations and activated migration targets set up the restricted Software Updates helper automatically on systemd hosts, including startup after reboot and a verified heartbeat. Matching existing helpers are preserved. If setup needs attention, ALPR stays installed and prints the manual recovery command. See [Linux browser updates](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/UPDATES.md#browser-update-page).
+
 ## After installation
 
 Open **Help** in ALPR for the searchable User Guide and its downloadable PDF. **Settings → Release** identifies the running version. Configure cameras and integrations deliberately, and review **Settings → Software Updates** for later stable releases. The latest release also provides the standalone User Guide PDF.

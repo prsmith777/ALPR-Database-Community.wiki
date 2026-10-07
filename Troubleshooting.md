@@ -10,6 +10,10 @@ Choose **Windows-x64-Setup.exe** under Assets in the [latest stable release](htt
 
 No. Normal updates preserve the password, ingestion API key, data and settings. Use **Settings → Software Updates**, complete the listed checks and select **Accept update**. Older native Windows installations without the updater service need the latest graphical Setup once, using its existing-installation update option. See [Windows updates](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md#update-an-existing-windows-installation).
 
+## Do Linux users still need to install the update helper manually?
+
+Fresh installations and activated migration targets from v0.1.53 set it up automatically on systemd Linux hosts. Existing matching helpers are kept. For an older installation without a helper or a setup warning, run `./alpr-community agent install` as the normal installation owner; it also enables startup after reboot and verifies readiness. It may request sudo permission once. Hosts without systemd can keep the terminal updater or use their existing service supervisor. See [Linux browser update recovery](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/UPDATES.md#browser-update-page).
+
 ## Why does localhost work but another computer cannot connect?
 
 `localhost` refers to the computer running the browser. Another device needs the ALPR computer's LAN address, application port and enabled local-network access. Follow [Windows network access](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#local-network-access); keep the database port local.
