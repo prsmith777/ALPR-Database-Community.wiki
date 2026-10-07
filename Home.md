@@ -1,0 +1,21 @@
+# ALPR Database Community documentation
+
+ALPR Database Community runs natively on Windows 10 22H2 x64 and Windows 11 x64, or with Docker Compose on supported x86-64 Linux hosts. The same application, database schema, authentication and recognition models are shared.
+
+## Start here
+
+- [Windows installation and maintenance](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md)
+- [Linux installation](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/INSTALL.md)
+- [Supported operating systems](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMPATIBILITY.md)
+- [Backups and Linux-to-Windows migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#cross-platform-import)
+- [Linux migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/MIGRATION_GUIDE.md)
+- [Latest stable release and installers](https://github.com/prsmith777/ALPR-Database-Community/releases/latest)
+- [Community roadmap](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMMUNITY_PRODUCT_ROADMAP.md)
+
+The searchable user guide and downloadable PDF are available under **Help** in ALPR. Use **Settings → Release** to identify your installed version and **Settings → Software Updates** for supported updates.
+
+Detailed instructions are maintained in the versioned repository guides linked above. For an older installation, use the documentation at its release tag.
+
+## Get help safely
+
+Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup questions and the [bug report form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible problems. Public reports must exclude passwords, API keys, real plates, camera images, private addresses and database contents. Report suspected vulnerabilities [privately](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new).
