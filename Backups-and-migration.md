@@ -15,6 +15,8 @@ Keep an independent backup before moving an installation. A normal updater's rec
 
 Copy the complete verified migration folder, including image files, settings/authentication where present, and manifests. A database dump alone is not the complete Setup bundle. Do not copy PostgreSQL physical data files between operating systems. Pause source ingestion for the move and retain the source until destination checks are accepted; Setup does not switch camera traffic.
 
+For an existing Docker installation on Windows, the native destination has its own PostgreSQL 17 database and data directory. From v0.1.54, Setup lets you choose unused application and database ports, so the original Docker application can stay on port 3000 while you verify the native application on another port such as 3001. Resume the original system only after the consistent backup is complete; changes made there afterward are not synchronized into the imported copy. Switch Blue Iris to the destination deliberately after verification. See [Migration guide](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/MIGRATION_GUIDE.md) and [Windows Setup](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md).
+
 ## Move to Linux or maintain Linux
 
 - [Guided Linux migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/MIGRATION_GUIDE.md).

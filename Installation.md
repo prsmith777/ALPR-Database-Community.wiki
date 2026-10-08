@@ -15,6 +15,8 @@ Download the **Windows-x64-Setup.exe** asset from the [latest stable release](ht
 
 The Windows guide explains the exact Setup choices, initial password, first login, local-network access, backups and future UI updates. For service, architecture or recovery details, use [Native Windows maintenance](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md).
 
+From v0.1.54, fresh installs and migrations let you select the application and database ports in Setup. If the original Docker application uses port 3000, choose an unused native application port such as 3001. Windows installs a separate PostgreSQL 17 cluster; it does not replace the original Docker database. Later application-port changes are available in **Settings → General → Windows connection port**, with automatic restart and a link to the new address. Update Blue Iris's destination port after changing it. See the [Windows port and migration guidance](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md).
+
 ## Linux
 
 Follow the [README quick start](https://github.com/prsmith777/ALPR-Database-Community#linux) and [Linux installation guide](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/INSTALL.md). The verified bootstrap installs supported prerequisites and runs the guided installer. Review the explicit [host compatibility matrix](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMPATIBILITY.md) first.
