@@ -18,6 +18,10 @@ Fresh installations and activated migration targets from v0.1.53 set it up autom
 
 `localhost` refers to the computer running the browser. Another device needs the ALPR computer's LAN address, application port and enabled local-network access. Follow [Windows network access](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#local-network-access); keep the database port local.
 
+## How do I change the Windows PostgreSQL port later?
+
+From v0.1.55, use **Settings → General → Windows connection ports → Local PostgreSQL port**. Select an unused port different from the application port, then choose **Change PostgreSQL port and restart**. Finish pending software updates first. Browser and Blue Iris URLs stay the same; PostgreSQL stays local. A conflict leaves ALPR running, and a failed or interrupted restart restores the previous database configuration. See [Windows port guidance](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md#changing-ports-after-installation).
+
 ## Why do Settings look different inside a VM?
 
 The shared layout adapts to browser width and zoom. A narrow view uses a horizontally scrolling Settings navigation bar. Maximize the browser or adjust zoom to reveal the wider sidebar layout.
