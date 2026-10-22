@@ -41,3 +41,7 @@ ReID needs a usable whole-vehicle image. Save the camera's direction profile, th
 ## Where can I ask for help?
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup help and the [bug form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible failures. Include the version and sanitized steps. Keep credentials, real plates, imagery, private addresses and database contents out of public reports. Use [private vulnerability reporting](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new) for security concerns.
+
+## Where do I enable State/Country?
+
+In Community v0.1.57 or later, open **Settings → General**, enable **Show State/Country column**, and select **Save Changes**. Then edit the value from Recognition Feed or Plate Database. You can type a new value, select a previous entry, or leave the field blank to clear it. The value is shared by reads of the same effective plate. If the control is missing, check **Settings → Release** and update first.
