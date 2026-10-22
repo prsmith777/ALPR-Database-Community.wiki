@@ -45,3 +45,7 @@ Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussi
 ## Where do I enable State/Country?
 
 In Community v0.1.57 or later, open **Settings → General**, enable **Show State/Country column**, and select **Save Changes**. Then edit the value from Recognition Feed or Plate Database. You can type a new value, select a previous entry, or leave the field blank to clear it. The value is shared by reads of the same effective plate. If the control is missing, check **Settings → Release** and update first.
+
+## How do I resize columns or find the Actions buttons?
+
+From v0.1.58, drag the divider at the right of a column heading in Recognition Feed or Plate Database. **Actions** uses a compact **⋯ menu** with full names when narrow; widen the column to show individual icons. Narrow text is shortened with an ellipsis and retains its full value on hover. Double-click a divider to reset its column, or choose **Reset widths** to restore the complete layout. Widths are stored per table in this browser; another browser or computer has its own layout.
