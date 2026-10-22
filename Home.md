@@ -7,6 +7,7 @@ ALPR Database Community runs natively on Windows 10 22H2 x64 and Windows 11 x64,
 - [Step-by-step Windows installation](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md)
 - [Linux installation](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/INSTALL.md)
 - [Supported operating systems](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMPATIBILITY.md)
+- [Docker on Windows or Linux → native Windows](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/DOCKER_TO_WINDOWS_MIGRATION.md)
 - [Backups and Linux-to-Windows migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#cross-platform-import)
 - [Linux migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/MIGRATION_GUIDE.md)
 - [Latest stable release and installers](https://github.com/prsmith777/ALPR-Database-Community/releases/latest)

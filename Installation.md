@@ -19,6 +19,8 @@ From v0.1.54, fresh installs and migrations let you select the application and d
 
 From v0.1.55, the same General card also provides **Local PostgreSQL port**. Changing it coordinates PostgreSQL and ALPR restarts while keeping your browser address, Blue Iris URLs, credentials, records and images. The database remains local. Failed or interrupted changes restore the original configuration, and later updates, software rollback and retained-data reinstall preserve the selected port. Restart Windows once after updating from an older release if the control asks for activation.
 
+From v0.1.56, Setup can export the original Docker database before creating a native installation. Choose **Move an existing ALPR database and images → Back up original Docker ALPR…**, then review the selected source and record count. For Docker on Linux, export on the source host and copy the verified folder to Windows. Follow the [migration guide](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/DOCKER_TO_WINDOWS_MIGRATION.md); the target must be empty and histories are not merged.
+
 ## Linux
 
 Follow the [README quick start](https://github.com/prsmith777/ALPR-Database-Community#linux) and [Linux installation guide](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/INSTALL.md). The verified bootstrap installs supported prerequisites and runs the guided installer. Review the explicit [host compatibility matrix](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMPATIBILITY.md) first.

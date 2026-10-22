@@ -34,6 +34,10 @@ Verify **Settings → Release** on the target computer after Setup completes. Pr
 
 ReID needs a usable whole-vehicle image. Save the camera's direction profile, then configure and save the recorded LPR or overview source and its timing for each direction. Use the frame diagnostics. Plate-only, clipped, ambiguous or monochrome frames may be unsuitable. See [vehicle identity](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/VEHICLE_IDENTITY.md). Similarity is a review aid, not identity proof.
 
+## Why did my migration backup contain no old records?
+
+**ALPR Migration Backup** exports native Windows Community. For an original Docker installation use v0.1.56+ Setup's **Back up original Docker ALPR…** button or the separate **ALPR Docker Migration Backup** shortcut. Review the selected application/database and plate-read count before export. Docker on Linux uses `./alpr-community migrate export-docker` from a prepared current checkout on the source host. Preserve any records already collected by native Community; the importer requires an empty target and cannot merge histories. See [Docker-to-Windows migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/DOCKER_TO_WINDOWS_MIGRATION.md).
+
 ## Where can I ask for help?
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup help and the [bug form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible failures. Include the version and sanitized steps. Keep credentials, real plates, imagery, private addresses and database contents out of public reports. Use [private vulnerability reporting](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new) for security concerns.
