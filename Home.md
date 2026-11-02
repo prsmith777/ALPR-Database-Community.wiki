@@ -6,6 +6,7 @@ ALPR Database Community runs natively on Windows 10 22H2 x64 and Windows 11 x64,
 
 - [Step-by-step Windows installation](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_INSTALL.md)
 - [Linux installation](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/INSTALL.md)
+- [Blue Iris and Axis camera inputs](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/CAMERA_INPUTS.md)
 - [Supported operating systems](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/COMPATIBILITY.md)
 - [Docker on Windows or Linux → native Windows](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/DOCKER_TO_WINDOWS_MIGRATION.md)
 - [Backups and Linux-to-Windows migration](https://github.com/prsmith777/ALPR-Database-Community/blob/main/docs/WINDOWS_NATIVE.md#cross-platform-import)
@@ -26,6 +27,14 @@ Detailed instructions are maintained in the versioned repository guides linked a
 ## Get help safely
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup questions and the [bug report form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible problems. Public reports must exclude passwords, API keys, real plates, camera images, private addresses and database contents. Report suspected vulnerabilities [privately](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new).
+
+## Axis camera recognition
+
+Community v0.1.59 adds **Settings > Integrations > Camera Inputs**. Choose Blue Iris or AXIS License Plate Verifier for each camera. Existing Blue Iris cameras appear automatically and continue using their existing alert actions.
+
+Axis can send recognition, plate images and supported scene images through authenticated HTTP push, MQTT, or both. Configure the camera identity, external broker/topic, image storage, optional ROI, movement direction labels and immediate or finalized processing. Durable receipts support retry, transport deduplication and later corrections while preserving original observations and human review. Recognition remains independent of Blue Iris recording.
+
+See [camera setup and compatibility](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.59/docs/CAMERA_INPUTS.md) and [User Guide 3.27](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.59/ALPR-Database-Community-User-Guide-3.27.pdf). Physical Axis camera and firmware validation remains outstanding.
 
 ## Adjustable columns and compact Actions
 
