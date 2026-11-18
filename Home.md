@@ -28,6 +28,14 @@ Detailed instructions are maintained in the versioned repository guides linked a
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup questions and the [bug report form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible problems. Public reports must exclude passwords, API keys, real plates, camera images, private addresses and database contents. Report suspected vulnerabilities [privately](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new).
 
+## Community 0.1.63
+
+[Release 0.1.63](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.63) restores touch scrolling inside long Tags and Cameras dropdowns in mobile Recognition Feed search options. The filter panel keeps the background locked while dropdowns scroll, and its Close button stays accessible above the sticky header. Use **Settings > Software Updates**; no database migrations or manual SQL steps are added. See [the update guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.63/docs/UPDATES.md) and [User Guide 3.31](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.63/ALPR-Database-Community-User-Guide-3.31.pdf).
+
+## Community 0.1.62
+
+[Release 0.1.62](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.62) adds confirmed deletion of Axis and Blue Iris camera inputs while preserving saved plate history and images. Deleted inputs stop importing and their HTTP credentials and live MQTT subscriptions are retired. See [camera input setup](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.62/docs/CAMERA_INPUTS.md).
+
 ## Community 0.1.61
 
 [Release 0.1.61](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.61) fixes oversized image IDs in read-only Home Assistant displays. Unavailable image IDs now return HTTP 404 without a database overflow error. Camera scope, expiration, revocation and read-only permissions remain enforced. Use **Settings > Software Updates**; this patch adds no SQL migrations. See [display setup](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.61/docs/HOME_ASSISTANT.md) and [User Guide 3.29](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.61/ALPR-Database-Community-User-Guide-3.29.pdf).
@@ -56,4 +64,4 @@ Narrow text uses an ellipsis and shows the full value on hover. Minimum widths k
 
 From Community v0.1.57, use **Settings → General → Show State/Country column → Save Changes** to enable the optional column in Recognition Feed and Plate Database. It is off by default. Operators and administrators can enter a value manually or select **Previous entries**. Reads of the same effective plate share the value; OCR does not populate it.
 
-Administrator corrections start with batch correction and recurring misread aliases enabled. Review the scope and preview affected reads before applying a batch. See [the current release guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.61/docs/COMMUNITY_PRODUCT_ROADMAP.md#plate-review-and-statecountry) and [User Guide 3.29](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.61/ALPR-Database-Community-User-Guide-3.29.pdf).
+Administrator corrections start with batch correction and recurring misread aliases enabled. Review the scope and preview affected reads before applying a batch. See [the current release guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.63/docs/COMMUNITY_PRODUCT_ROADMAP.md#plate-review-and-statecountry) and [User Guide 3.31](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.63/ALPR-Database-Community-User-Guide-3.31.pdf).
