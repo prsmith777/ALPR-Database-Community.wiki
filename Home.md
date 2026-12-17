@@ -28,6 +28,16 @@ Detailed instructions are maintained in the versioned repository guides linked a
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup questions and the [bug report form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible problems. Public reports must exclude passwords, API keys, real plates, camera images, private addresses and database contents. Report suspected vulnerabilities [privately](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new).
 
+## Community 0.1.66
+
+[Release 0.1.66](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.66) processes events from up to four Axis cameras at once and keeps each vehicle’s events in order. Check **Settings > Integrations > Camera Inputs** for the queue count, oldest wait and import delay. Existing inputs and queued events carry over. Allow time for the database to build indexes during the upgrade.
+
+Read the [update guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.66/docs/UPDATES.md), [camera troubleshooting guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.66/docs/CAMERA_INPUTS.md) and [User Guide 3.34](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.66/ALPR-Database-Community-User-Guide-3.34.pdf).
+
+## Community 0.1.64 and 0.1.65
+
+[Release 0.1.64](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.64) adds cleanup previews and background processing for large storage inventories. [Release 0.1.65](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.65) adds in-app updates for bundled PostgreSQL on Windows. Check **Settings > Software Updates** after the app restarts and install the database patch if offered.
+
 ## Community 0.1.63
 
 [Release 0.1.63](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.63) restores touch scrolling inside long Tags and Cameras dropdowns in mobile Recognition Feed search options. The filter panel keeps the background locked while dropdowns scroll, and its Close button stays accessible above the sticky header. Use **Settings > Software Updates**; no database migrations or manual SQL steps are added. See [the update guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.63/docs/UPDATES.md) and [User Guide 3.31](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.63/ALPR-Database-Community-User-Guide-3.31.pdf).
@@ -64,4 +74,4 @@ Narrow text uses an ellipsis and shows the full value on hover. Minimum widths k
 
 From Community v0.1.57, use **Settings → General → Show State/Country column → Save Changes** to enable the optional column in Recognition Feed and Plate Database. It is off by default. Operators and administrators can enter a value manually or select **Previous entries**. Reads of the same effective plate share the value; OCR does not populate it.
 
-Administrator corrections start with batch correction and recurring misread aliases enabled. Review the scope and preview affected reads before applying a batch. See [the current release guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.63/docs/COMMUNITY_PRODUCT_ROADMAP.md#plate-review-and-statecountry) and [User Guide 3.31](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.63/ALPR-Database-Community-User-Guide-3.31.pdf).
+Administrator corrections start with batch correction and recurring misread aliases enabled. Review the scope and preview affected reads before applying a batch. See [the current release guide](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.66/docs/COMMUNITY_PRODUCT_ROADMAP.md#plate-review-and-statecountry) and [User Guide 3.34](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.66/ALPR-Database-Community-User-Guide-3.34.pdf).
