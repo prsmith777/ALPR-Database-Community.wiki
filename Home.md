@@ -28,6 +28,14 @@ Detailed instructions are maintained in the versioned repository guides linked a
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup questions and the [bug report form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible problems. Public reports must exclude passwords, API keys, real plates, camera images, private addresses and database contents. Report suspected vulnerabilities [privately](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new).
 
+## Community 0.1.67
+
+[Release 0.1.67](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.67) verifies expired Axis receipts against the rollback backup and removes an unused dependency flagged by the security scan. Accepted installations can update in **Settings → Software Updates**.
+
+If v0.1.66 is blocked specifically on `camera_input_events`, keep your backup. Follow the [Docker recovery instructions](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.67/docs/UPDATES.md#if-v0166-reports-a-decrease-in-camera_input_events) or [Windows recovery instructions](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.67/docs/WINDOWS_NATIVE.md#recovering-a-blocked-v0166-validation), then finish the upgrade in the app.
+
+[User Guide 3.35 (PDF)](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.67/ALPR-Database-Community-User-Guide-3.35.pdf) · [Preparing for 0.1.67](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.67/docs/UPDATES.md#preparing-for-v0167)
+
 ## Community 0.1.66
 
 [Release 0.1.66](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.66) processes events from up to four Axis cameras at once and keeps each vehicle’s events in order. Check **Settings > Integrations > Camera Inputs** for the queue count, oldest wait and import delay. Existing inputs and queued events carry over. Allow time for the database to build indexes during the upgrade.
