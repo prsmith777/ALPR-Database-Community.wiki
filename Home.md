@@ -28,6 +28,14 @@ Detailed instructions are maintained in the versioned repository guides linked a
 
 Use [Discussions](https://github.com/prsmith777/ALPR-Database-Community/discussions) for setup questions and the [bug report form](https://github.com/prsmith777/ALPR-Database-Community/issues/new?template=bug_report.yml) for reproducible problems. Public reports must exclude passwords, API keys, real plates, camera images, private addresses and database contents. Report suspected vulnerabilities [privately](https://github.com/prsmith777/ALPR-Database-Community/security/advisories/new).
 
+## Community 0.1.68
+
+[Release 0.1.68](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.68) fixes update checks that could fail when signing in cleared expired sessions or background workers finished direction tasks. Accepted installations can update in **Settings → Software Updates**.
+
+If Docker v0.1.66 or v0.1.67 is blocked on `user_sessions`, login limits, direction processing or Axis receipts, keep your backup and use the [v0.1.68 recovery instructions](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.68/docs/UPDATES.md#recovering-a-blocked-docker-update). Use this version even if you tried the v0.1.67 launcher. Finish acceptance and installation in the app.
+
+[Windows recovery for v0.1.66](https://github.com/prsmith777/ALPR-Database-Community/blob/v0.1.68/docs/WINDOWS_NATIVE.md#recovering-a-blocked-v0166-validation) · [User Guide 3.36](https://github.com/prsmith777/ALPR-Database-Community/releases/download/v0.1.68/ALPR-Database-Community-User-Guide-3.36.pdf)
+
 ## Community 0.1.67
 
 [Release 0.1.67](https://github.com/prsmith777/ALPR-Database-Community/releases/tag/v0.1.67) verifies expired Axis receipts against the rollback backup and removes an unused dependency flagged by the security scan. Accepted installations can update in **Settings → Software Updates**.
